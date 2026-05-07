@@ -1,0 +1,327 @@
+:root {
+  --gradient: linear-gradient(135deg, #ff2c2c, #c814ff);
+}
+
+body {
+    background-color: #0d0d0d;
+    color: white;
+    margin: 0;
+    font-family: Montserrat;
+    text-align: justify;
+}
+
+body *:focus {
+    outline: solid 1px white;
+    border-radius: 5px;
+}
+
+h1 {
+    background: var(--gradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    width: fit-content;
+    font-weight: 800;
+}
+
+h2 {
+    color: #ffa6a6;
+}
+
+h2, h3, h4 {
+    text-align: start;
+    margin: 10px 0;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    background: var(--gradient);
+    color: white;
+    font-weight: 600;
+}
+
+button:hover {
+    scale: 1.1;
+}
+
+.tags {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.tags span {
+    height: fit-content;
+    padding: 5px 10px;
+    margin: 5px;
+    border: solid 1px transparent;
+    background:
+    linear-gradient(#0d0d0d, #0d0d0d) padding-box,
+    var(--gradient) border-box;
+    border-radius: 20px;
+    font-size: 14px;
+    cursor: default;
+}
+
+.card {
+    border: solid 1px transparent;
+    background:
+    linear-gradient(#0d0d0d, #0d0d0d) padding-box,
+    var(--gradient) border-box;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 10px 0;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: #0d0d0d;
+    padding: 20px;
+    padding-bottom: 0;
+}
+
+header div {
+    display: flex;
+    min-width: inherit;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 30px;
+    font-weight: 900;
+    margin: 0;
+}
+
+header h2 {
+    font-size: 16px;
+    font-weight: 400;
+    margin: 0;
+    color: #bbbbbb;
+}
+
+header button {
+    height: 40px;
+    cursor: pointer;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: fit-content;
+    justify-self: center;
+    padding: 10px;
+    font-size: 16px;
+    padding-bottom: 0;
+}
+
+nav a {
+    margin: 5px;
+    padding: 5px 10px;
+    border: solid 2px transparent;
+    background:
+    linear-gradient(#0d0d0d, #0d0d0d) padding-box,
+    var(--gradient) border-box;
+    border-radius: 20px;
+    height: fit-content;
+}
+
+nav a:hover {
+    scale: 1.1;
+    font-weight: 600;
+    border: solid 2px transparent;
+}
+
+main {
+    max-width: 50vw;
+    margin: auto;
+}
+
+main section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#home * {
+    margin: 0;
+}
+
+#home h2 {
+    font-size: 30px;
+    font-weight: 400;
+    color: white;
+}
+
+#home h1 {
+    font-size: 80px;
+    font-weight: 900;
+    background: var(--gradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+#home p {
+    font-size: 18px;
+    text-align: start;
+}
+
+#home span {
+    display: flex;
+    margin: 50px;
+    justify-content: center;
+}
+
+#home span a:hover {
+    scale: 1.1;
+}
+
+#home span a svg {
+    width: 60px;
+    height: 60px;
+    margin: 20px;
+}
+
+.card h3 {
+    color: #bbbbbb;
+    font-weight: 400;
+    font-size: 14px;
+}
+
+.card h4 {
+    font-weight: 400;
+    font-size: 18px;
+}
+
+.project span {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.project div {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.project a {
+    display: flex;
+    border: solid 1px white;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 5px;
+}
+
+#projects .project a:hover {
+    transform: scale(1.05);
+}
+
+.project a svg {
+    width: 15px;
+    height: 15px;
+    margin-left: 5px;
+}
+
+#tech-stack .tags {
+    justify-content: center;
+}
+
+#contact .card div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin: 20px 0;
+}
+
+#contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin: 20px 0 0 0;
+}
+
+#contact form input, #contact form textarea {
+    margin-bottom: 10px;
+    font-family: inherit;
+    color: inherit;
+    border: solid 1px transparent;
+    background:
+    linear-gradient(#0d0d0d, #0d0d0d) padding-box,
+    var(--gradient) border-box;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+#contact form input:focus, #contact form textarea:focus {
+    outline: none;
+}
+
+textarea {
+    resize: none;
+    height: 100px;
+}
+
+#contact .submit-btn {
+    background: var(--gradient);
+    border: none;
+    padding: 10px;
+}
+
+#contact .submit-btn:hover {
+    cursor: pointer;
+}
+
+#contact .submit-btn:focus {
+    outline: solid 1px white;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 100px 0;
+    gap: 10px;
+}
+
+footer h1, footer h2 {
+    margin: 0;
+}
+
+footer h2 {
+    color: #bbbbbb;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+footer span {
+    display: flex;
+    margin: 20px 0;
+}
+
+footer span a {
+    margin: 20px;
+}
+
+footer span a:hover {
+    scale: 1.1;
+}
+
+footer span a svg {
+    width: 40px;
+    height: 40px;
+}
